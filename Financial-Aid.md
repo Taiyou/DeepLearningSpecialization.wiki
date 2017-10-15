@@ -1,4 +1,4 @@
-A financial aid is required to two parts.
+A financial aid is required to two writings.
 1. Why Do I have to Apply?
 2. What is my Career Goal?
 I store all the documents here for further people to apply to it.
